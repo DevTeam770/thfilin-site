@@ -1,0 +1,19 @@
+:root {
+  --color-bg: #faf7f0;
+  --color-surface: #ffffff;
+  --color-navy: #0b1d33;
+  --color-navy-light: #132a47;
+  --color-gold: #d4a94c;
+  --color-gold-light: #f4e7c9;
+  --color-text: #1b2430;
+  --color-text-muted: #5c6773;
+  --color-border: #e5ddc9;
+  --color-danger: #b3413a;
+  --color-success: #3a7d55;
+
+  --font-family: 'Heebo', system-ui, sans-serif;
+  --radius: 14px;
+  --radius-sm: 8px;
+  --shadow: 0 4px 20px rgba(11, 29, 51, 0.08);
+  --max-width: 1080px;
+}
